@@ -1,0 +1,14 @@
+C:\Users\facup\OneDrive\Desktop\Software\Programacion II\P.O.O_proyecto\fitnessPro\obj\Debug\net10.0\fitnessPro.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\facup\OneDrive\Desktop\Software\Programacion II\P.O.O_proyecto\fitnessPro\obj\Debug\net10.0\fitnessPro.AssemblyInfoInputs.cache
+C:\Users\facup\OneDrive\Desktop\Software\Programacion II\P.O.O_proyecto\fitnessPro\obj\Debug\net10.0\fitnessPro.AssemblyInfo.cs
+C:\Users\facup\OneDrive\Desktop\Software\Programacion II\P.O.O_proyecto\fitnessPro\obj\Debug\net10.0\fitnessPro.csproj.CoreCompileInputs.cache
+C:\Users\facup\OneDrive\Desktop\Software\Programacion II\P.O.O_proyecto\fitnessPro\bin\Debug\net10.0\fitnessPro.exe
+C:\Users\facup\OneDrive\Desktop\Software\Programacion II\P.O.O_proyecto\fitnessPro\bin\Debug\net10.0\fitnessPro.deps.json
+C:\Users\facup\OneDrive\Desktop\Software\Programacion II\P.O.O_proyecto\fitnessPro\bin\Debug\net10.0\fitnessPro.runtimeconfig.json
+C:\Users\facup\OneDrive\Desktop\Software\Programacion II\P.O.O_proyecto\fitnessPro\bin\Debug\net10.0\fitnessPro.dll
+C:\Users\facup\OneDrive\Desktop\Software\Programacion II\P.O.O_proyecto\fitnessPro\bin\Debug\net10.0\fitnessPro.pdb
+C:\Users\facup\OneDrive\Desktop\Software\Programacion II\P.O.O_proyecto\fitnessPro\obj\Debug\net10.0\fitnessPro.dll
+C:\Users\facup\OneDrive\Desktop\Software\Programacion II\P.O.O_proyecto\fitnessPro\obj\Debug\net10.0\refint\fitnessPro.dll
+C:\Users\facup\OneDrive\Desktop\Software\Programacion II\P.O.O_proyecto\fitnessPro\obj\Debug\net10.0\fitnessPro.pdb
+C:\Users\facup\OneDrive\Desktop\Software\Programacion II\P.O.O_proyecto\fitnessPro\obj\Debug\net10.0\fitnessPro.genruntimeconfig.cache
+C:\Users\facup\OneDrive\Desktop\Software\Programacion II\P.O.O_proyecto\fitnessPro\obj\Debug\net10.0\ref\fitnessPro.dll
